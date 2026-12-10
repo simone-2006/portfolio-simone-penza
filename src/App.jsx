@@ -114,7 +114,7 @@ const SOCIAL_LINKS = [
   {
     label: "LinkedIn",
     icon: <FaLinkedin size={18} />,
-    href: "https://www.linkedin.com/in/simone-penza-604031388",
+    href: "https://www.linkedin.com/in/simonepenza/",
   },
 ];
 
